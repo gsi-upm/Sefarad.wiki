@@ -1,0 +1,1 @@
+In this section we will explain how to create new widgets in Sefarad, or import existing ones. 
