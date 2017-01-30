@@ -2,9 +2,9 @@ First of all, you will need to install certain packages and clone Sefarad reposi
 * Download and extract the compressed files or clone the repository into your machine <br>
 `git clone https://github.com/gsi-upm/sefarad-3.0.git`
 * Configure and run Sefarad <br>
-`python start.py`<br>
+`python launch.py`<br>
 * Open Sefarad. You can change the default localhost port (8080) by editing the web.py file.  
-`http://localhost:8080`
+`http://localhost:8000`
 
 After this, you will need to install some additional pluggins in order to import your custom dataset and create your own widgets inside Sefarad.
 
